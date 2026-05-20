@@ -17,4 +17,4 @@
 ## Deploy
 1. `git clone https://github.com/ENERTEF/EnerTEF_central_Portal_TE9`
 2. Create .env file 
-3. docker compose up -d --build
+3. docker compose up -d --build 
